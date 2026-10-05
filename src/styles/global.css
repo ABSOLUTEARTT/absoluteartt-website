@@ -170,7 +170,17 @@ a {
     }
 
     /* Keep indicators quiet, just transition them */
-    .status-dot, .pill-icon, .type-icon {
+    .status-dot, .type-icon {
+        transition: opacity var(--duration-fast) var(--easing-cinematic);
+    }
+    
+    .pill-icon {
+        filter: brightness(0.35); /* Turns white to black/dark grey */
+        transition: opacity var(--duration-fast) var(--easing-cinematic);
+    }
+
+    /* temporary match to avoid breaking */
+    .status-dot-fake {
         transition: opacity var(--duration-fast) var(--easing-cinematic);
     }
     

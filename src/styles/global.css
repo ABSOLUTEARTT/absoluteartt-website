@@ -142,25 +142,23 @@ a {
     /* Base reveal for cards/sections */
     .subtle-reveal {
         opacity: 0;
-        transform: translateY(8px);
-        transition: opacity var(--duration-slow) var(--easing-reveal),
-                    transform var(--duration-slow) var(--easing-reveal);
-        will-change: opacity, transform;
+        transition: opacity var(--duration-slow) var(--easing-reveal);
+        will-change: opacity;
     }
     
     .subtle-reveal[data-revealed="true"] {
         opacity: 1;
-        transform: translateY(0);
-    }
+        }
     
     /* Film Card Hover: Extremely subtle scale */
     .card {
         transition: transform var(--duration-medium) var(--easing-cinematic);
     }
     .card:hover .card-bg {
-        transform: scale(1.015);
+        transform: translate3d(0, var(--img-y, 0px), 0) scale(1.015);
     }
     .card-bg {
+        transform: translate3d(0, var(--img-y, 0px), 0);
         transition: transform var(--duration-xslow) var(--easing-cinematic);
         will-change: transform;
     }
@@ -170,12 +168,7 @@ a {
 
     
     /* Title Hover: Subtle opacity only, no transform to avoid breaking layouts */
-    .card:hover .promise-logo,
-    .card:hover .devmaya-title,
-    .card:hover .late-composite-img,
-    .card:hover .eye-title {
-        opacity: 0.9;
-    }
+    
     .promise-logo, .devmaya-title, .late-composite-img, .eye-title {
         transition: opacity var(--duration-xslow) var(--easing-cinematic); /* Very gradual increase */
         will-change: opacity;
@@ -185,18 +178,10 @@ a {
     .status-dot, .pill-icon, .type-icon {
         transition: opacity var(--duration-fast) var(--easing-cinematic);
     }
-    .card:hover .status-dot, 
-    .card:hover .pill-icon, 
-    .card:hover .type-icon {
-        opacity: 0.85;
-    }
+    
     
     /* Ecosystem modules subtle hover */
-    .card:hover .fpro-icon,
-    .card:hover .collab-logo {
-        transform: scale(1.01);
-        transition: transform var(--duration-medium) var(--easing-cinematic);
-    }
+    
     .fpro-icon, .collab-logo {
         transition: transform var(--duration-medium) var(--easing-cinematic);
         will-change: transform;

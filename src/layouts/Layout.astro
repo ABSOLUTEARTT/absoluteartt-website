@@ -48,11 +48,76 @@ const { title } = Astro.props;
                     threshold: 0.05
                 });
 
-                const elements = document.querySelectorAll('.card, .statement-card, .legend-section, .newsletter-section');
-                elements.forEach(el => {
+                // One-time reveal for non-film sections
+                const revealElements = document.querySelectorAll('.statement-card, .legend-section, .newsletter-section');
+                revealElements.forEach(el => {
                     el.classList.add('subtle-reveal');
                     observer.observe(el);
                 });
+
+              // EXPERIMENTAL: Film Banner Stack Motion System
+                const filmCards = document.querySelectorAll('.card');
+                let ticking = false;
+
+                function updateStack() {
+                    const viewportHeight = window.innerHeight;
+                    
+                    filmCards.forEach((card, index) => {
+                        const rect = card.getBoundingClientRect();
+                        const elementCenter = rect.top + rect.height / 2;
+                        const viewportCenter = viewportHeight / 2;
+                        
+                        // Distance normalized (-1 is above center, 1 is below center)
+                        let distance = (elementCenter - viewportCenter) / (viewportHeight * 0.85);
+                        distance = Math.max(-1, Math.min(1, distance));
+                        
+                        let yOffset = 0;
+                        let scale = 1;
+                        let imgY = 0;
+
+                        if (distance > 0) {
+                            // Incoming
+                            const easedDist = Math.pow(distance, 1.5);
+                            yOffset = easedDist * 24;
+                            scale = 1 - (easedDist * 0.012);
+                            
+                            // Micro-detail: image shifts 2px during final 20%
+                            if (distance < 0.2) {
+                                imgY = (distance / 0.2) * 2;
+                            } else {
+                                imgY = 2;
+                            }
+                        } else {
+                            // Outgoing
+                            const absDist = Math.abs(distance);
+                            const easedDist = Math.pow(absDist, 1.5);
+                            
+                            yOffset = easedDist * -5;
+                            scale = 1 - (easedDist * 0.003);
+                        }
+
+                        // The first card should barely move at all
+                        if (index === 0) {
+                            yOffset *= 0.1;
+                            scale = 1 - ((1 - scale) * 0.1);
+                            imgY = 0;
+                        }
+
+                        card.style.transform = `translate3d(0, ${yOffset}px, 0) scale(${scale})`;
+                        card.style.setProperty('--img-y', `${imgY}px`);
+                    });
+                    ticking = false;
+                }
+
+                window.addEventListener('scroll', () => {
+                    if (!ticking) {
+                        window.requestAnimationFrame(updateStack);
+                        ticking = true;
+                    }
+                }, { passive: true });
+
+                // Initial layout
+                updateStack();
             });
         </script>
 	</body>

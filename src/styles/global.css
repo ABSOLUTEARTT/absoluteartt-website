@@ -175,8 +175,6 @@ a {
     }
     
     .pill-icon {
-        background-color: #000000; /* Fills the transparent text hole with dark grey */
-        border-radius: 14px; /* Clips the background to the pill shape */
         transition: opacity var(--duration-fast) var(--easing-cinematic);
     }
 

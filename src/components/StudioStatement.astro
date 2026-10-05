@@ -1,0 +1,104 @@
+---
+---
+<section class="studio-statement">
+    <div class="statement-card">
+        <img src="/assets/images/statement-bg.png" alt="Nanku Master Production Bible Background" class="statement-bg" />
+        <div class="statement-content">
+            <h2 class="statement-title">
+                <span class="brand">ABSOLUTEARTT<span style="font-size: 0.6em; vertical-align: top;">&reg;</span></span> <span class="is-an">is an</span><br/>
+                <span class="auteur">auteur-driven film studio.</span>
+            </h2>
+            <p class="statement-tagline">Story-first. Live action. Sensory storytelling.</p>
+            <p class="statement-body">
+                We create <strong>original, IP-driven worlds</strong> &mdash; beginning with cinema and extending into games, apps, Interactive experiences, design, music and other forms of storytelling. Our Labs are where these ideas are explored, expanded and reimagined. We build worlds, we dont sell services.
+            </p>
+        </div>
+    </div>
+</section>
+
+<style>
+    .studio-statement {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .statement-card {
+        position: relative;
+        width: var(--content-width);
+        height: 315px; /* Proportional to 1024x249 */
+        border-radius: 20px; /* Slight rounding based on mockup */
+        overflow: hidden;
+    }
+
+    .statement-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    .statement-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 5;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 80px; /* Aligned well within the left page */
+        padding-right: 80px; /* Allow text to flow across the card to hit the 2-line target */
+    }
+
+    .statement-title {
+        font-family: var(--font-serif);
+        color: #f3efd4;
+        margin: 0 0 12px 0;
+        line-height: 1.2;
+    }
+
+    .brand {
+        font-family: var(--font-sans);
+        font-weight: 900;
+        font-size: 32px;
+        letter-spacing: 0.5px;
+    }
+
+    .is-an {
+        font-weight: 400;
+        font-style: italic;
+        font-size: 30px;
+    }
+
+    .auteur {
+        font-weight: 700;
+        font-size: 32px;
+    }
+
+    .statement-tagline {
+        font-family: var(--font-sans);
+        color: #f3efd4;
+        font-size: 19px;
+        font-weight: 900;
+        font-style: normal;
+        margin: 0 0 16px 0;
+        opacity: 0.65; /* Faded per user request */
+    }
+
+    .statement-body {
+        font-family: var(--font-sans);
+        color: #877867;
+        font-size: 13px;
+        line-height: 1.6;
+        font-weight: 400;
+        margin: 0;
+        max-width: 950px; /* Increased massively to ensure 2 lines */
+    }
+</style>
+
+

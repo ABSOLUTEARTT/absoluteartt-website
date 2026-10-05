@@ -68,6 +68,15 @@
     --font-sans: 'Lato', sans-serif;
     --font-serif: 'Cardo', serif;
     
+
+    /* Motion System */
+    --easing-cinematic: cubic-bezier(0.25, 0.1, 0.25, 1);
+    --easing-reveal: cubic-bezier(0.2, 0, 0, 1);
+    --duration-fast: 0.3s;
+    --duration-medium: 0.6s;
+    --duration-slow: 1.2s;
+    --duration-xslow: 2.4s;
+
     /* Colors */
     --bg-color: #ffffff;
     --text-color: #000000;
@@ -75,7 +84,7 @@
 }
 
 [data-theme="dark"] {
-    --bg-color: #1a1918;
+    --bg-color: #030303; /* Theatre mode */
     --text-color: #f0ece6;
 }
 
@@ -125,4 +134,105 @@ a {
     align-items: center;
     gap: var(--gap-standard);
     width: var(--page-width); 
+}
+
+
+/* --- MOTION SYSTEM RULES --- */
+@media (prefers-reduced-motion: no-preference) {
+    /* Base reveal for cards/sections */
+    .subtle-reveal {
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity var(--duration-slow) var(--easing-reveal),
+                    transform var(--duration-slow) var(--easing-reveal);
+        will-change: opacity, transform;
+    }
+    
+    .subtle-reveal[data-revealed="true"] {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+    /* Film Card Hover: Extremely subtle scale */
+    .card {
+        transition: transform var(--duration-medium) var(--easing-cinematic);
+    }
+    .card:hover .card-bg {
+        transform: scale(1.015);
+    }
+    .card-bg {
+        transition: transform var(--duration-xslow) var(--easing-cinematic);
+        will-change: transform;
+    }
+    
+    /* Film Title Hover: Subtle opacity */
+    
+
+    
+    /* Title Hover: Subtle opacity only, no transform to avoid breaking layouts */
+    .card:hover .promise-logo,
+    .card:hover .devmaya-title,
+    .card:hover .late-composite-img,
+    .card:hover .eye-title {
+        opacity: 0.9;
+    }
+    .promise-logo, .devmaya-title, .late-composite-img, .eye-title {
+        transition: opacity var(--duration-xslow) var(--easing-cinematic); /* Very gradual increase */
+        will-change: opacity;
+    }
+
+    /* Keep indicators quiet, just transition them */
+    .status-dot, .pill-icon, .type-icon {
+        transition: opacity var(--duration-fast) var(--easing-cinematic);
+    }
+    .card:hover .status-dot, 
+    .card:hover .pill-icon, 
+    .card:hover .type-icon {
+        opacity: 0.85;
+    }
+    
+    /* Ecosystem modules subtle hover */
+    .card:hover .fpro-icon,
+    .card:hover .collab-logo {
+        transform: scale(1.01);
+        transition: transform var(--duration-medium) var(--easing-cinematic);
+    }
+    .fpro-icon, .collab-logo {
+        transition: transform var(--duration-medium) var(--easing-cinematic);
+        will-change: transform;
+    }
+}
+
+[data-theme="dark"] .promise-card:hover {
+    box-shadow: 0 0 160px rgba(255, 255, 255, 0.25), 0 0 60px rgba(255, 255, 255, 0.1); /* Screen illuminates on hover */
+}
+
+
+/* Theatre Mode: Photographic Internal Glow on Promise Banner */
+[data-theme="dark"] .promise-card {
+    position: relative;
+    box-shadow: none; /* Remove any external glow */
+}
+
+/* Base state for the glow layer so it exists in both modes, but is only visible in dark mode */
+.promise-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 2; /* Above the image, below the text/logos */
+    opacity: 0;
+    transition: opacity var(--duration-medium) var(--easing-cinematic);
+    background: 
+        radial-gradient(ellipse at 0% 0%, rgba(255, 180, 70, 1) 0%, rgba(255, 180, 70, 0.1) 15%, transparent 35%),
+        radial-gradient(ellipse at 100% 0%, rgba(255, 180, 70, 1) 0%, rgba(255, 180, 70, 0.1) 15%, transparent 35%);
+    mix-blend-mode: screen; /* Makes it act like real light */
+}
+
+[data-theme="dark"] .promise-card::after {
+    opacity: 0.01; /* Extremely minimal */
+}
+
+[data-theme="dark"] .promise-card:hover::after {
+    opacity: 0.03; /* Extremely minimal */
 }

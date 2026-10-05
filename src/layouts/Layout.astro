@@ -16,8 +16,12 @@ const { title } = Astro.props;
         <meta name="description" content="ABSOLUTEARTTAr is an auteur-driven film studio creating original IP.">
 	
         <script is:inline>
-            // Apply theme immediately to prevent Flash of Unstyled Content (FOUC)
-            const theme = localStorage.getItem('theme');
+            // Theatre Mode is the default experience
+            let theme = localStorage.getItem('theme');
+            if (!theme) {
+                theme = 'dark';
+                localStorage.setItem('theme', 'dark');
+            }
             if (theme === 'dark') {
                 document.documentElement.setAttribute('data-theme', 'dark');
             }
@@ -25,5 +29,31 @@ const { title } = Astro.props;
     </head>
 	<body>
 		<slot />
+	
+        <script is:inline>
+            document.addEventListener('DOMContentLoaded', () => {
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (prefersReducedMotion) return;
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.setAttribute('data-revealed', 'true');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    root: null,
+                    rootMargin: '0px 0px -50px 0px',
+                    threshold: 0.05
+                });
+
+                const elements = document.querySelectorAll('.card, .statement-card, .legend-section, .newsletter-section');
+                elements.forEach(el => {
+                    el.classList.add('subtle-reveal');
+                    observer.observe(el);
+                });
+            });
+        </script>
 	</body>
 </html>

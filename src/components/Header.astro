@@ -9,14 +9,8 @@
     <div class="header-right">
         
         <div class="header-dynamic-area">
-            <!-- Default State: Status -->
-            <div class="status-indicator" id="header-status">
-                <img src="/assets/images/website_under_development_status_icon.png" alt="Status Dot" class="status-dot-img" />
-                <span class="status-text">website under-development &middot; ver 0.1 alpha</span>
-            </div>
-
-            <!-- Open State: Inline Navigation -->
-            <nav class="inline-nav" id="header-nav">
+            <!-- Inline Navigation -->
+            <nav class="inline-nav" id="header-nav" style="opacity: 1; pointer-events: auto;">
                 <a href="#" class="inline-link">Films</a>
                 <a href="#" class="inline-link">Shop</a>
                 <a href="#" class="inline-link active">
@@ -43,6 +37,22 @@
             </button>
         </div>
         
+        
+        <!-- Full-Screen Mobile Menu -->
+        <div class="mobile-fullscreen-menu" id="mobile-menu">
+            <nav class="mobile-nav-links">
+                <a href="#" class="mobile-link">Films</a>
+                <a href="#" class="mobile-link">Shop</a>
+                <a href="#" class="mobile-link">Notebook</a>
+                <a href="#" class="mobile-link">Labs</a>
+                <a href="#" class="mobile-link">About</a>
+            </nav>
+            <div class="mobile-menu-footer">
+                <a href="#" class="mobile-sublink">Contact</a>
+                <a href="#" class="mobile-sublink">Brand-kit</a>
+            </div>
+        </div>
+
         <!-- Combined Toggle Button -->
         <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" id="menu-toggle-btn">
             <div class="icon-container">
@@ -311,24 +321,80 @@
     :global([data-theme="dark"]) .status-dot-img {
         filter: invert(1);
     }
+    
+    .mobile-fullscreen-menu { display: none; }
     @media (max-width: 768px) {
         .inline-nav {
-            gap: 16px;
+            display: none !important; /* Hide inline nav on mobile */
         }
         .logo-img {
-            height: 12px;
+            height: 16px !important; /* Make logo bigger */
         }
         .main-header {
-            padding-left: var(--header-padding-x);
-            padding-right: var(--header-padding-x);
+            padding-left: 24px;
+            padding-right: 24px;
         }
-        .right-tools {
-            display: none !important;
+        .header-tools {
+            display: flex !important;
+            gap: 12px;
+            margin-right: 12px;
+        }
+        .header-right {
+            gap: 12px;
         }
         .status-indicator {
             display: none !important;
         }
-    }</style>
+        
+        /* Full screen menu */
+        .mobile-fullscreen-menu {
+            display: flex;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: var(--bg-color);
+            z-index: -1;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+        .main-header.menu-open .mobile-fullscreen-menu {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .mobile-nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            text-align: center;
+        }
+        .mobile-link {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            color: var(--text-color);
+            text-decoration: none;
+            letter-spacing: 0.1em;
+        }
+        .mobile-menu-footer {
+            margin-top: 60px;
+            display: flex;
+            gap: 24px;
+        }
+        .mobile-sublink {
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+            font-size: 14px;
+            color: #888;
+            text-decoration: none;
+        }
+    }
+</style>
 
 
 <script>
@@ -342,9 +408,11 @@
                 
                 if (isOpen) {
                     header.classList.remove('menu-open');
+                    document.body.style.overflow = '';
                     toggleBtn.setAttribute('aria-expanded', 'false');
                 } else {
                     header.classList.add('menu-open');
+                    document.body.style.overflow = 'hidden';
                     toggleBtn.setAttribute('aria-expanded', 'true');
                 }
             });

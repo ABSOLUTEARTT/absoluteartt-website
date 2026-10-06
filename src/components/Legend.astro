@@ -3,7 +3,7 @@
 <section class="legend-section">
     <div class="legend-wrapper">
         <picture class="legend-image">
-            <source media="(max-width: 768px)" srcset="/assets/images/mobile/LEGEND copy.png" />
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/legend-mobile-v2.png" />
             <img src="/assets/images/legend-new.png" alt="Legend" style="width:100%;height:100%;object-fit:contain;" />
         </picture>
     </div>
@@ -28,9 +28,18 @@
     }
     @media (max-width: 768px) {
         .legend-wrapper {
-            height: auto;
-            min-height: 100px;
+            height: auto !important;
+            width: 100% !important;
+            aspect-ratio: 1024 / 419;
+            min-height: 0;
+            padding: 0 20px;
+            box-sizing: border-box;
         }
-    }
-</style>
+        .legend-image img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: contain !important;
+        }
+    }</style>
+
 

@@ -16,37 +16,51 @@
 
         <!-- Badges in bottom right corner using newly provided icons -->
         <div class="card-badges">
-            <img src="/assets/images/in production_icon copy 6.png" class="status-dot" alt="In Production" />
-            <img src="/assets/images/promise-feature-pill.png" class="pill-icon" alt="Feature" />
-            <img src="/assets/images/live-action-icon copy 3.png" class="type-icon" alt="Live Action" />
-        </div>
+                <img src="/assets/images/in production_icon copy 6.png" class="status-dot desktop-badge" alt="In Production" />
+                <img src="/assets/images/promise-feature-pill.png" class="pill-icon desktop-badge" alt="Feature" />
+                <img src="/assets/images/live-action-icon copy 3.png" class="type-icon desktop-badge" alt="Live Action" />
+                <img src="/assets/images/mobile/in production_icon copy 2.png" class="mobile-badge" alt="" />
+            </div>
     </div>
 
     <!-- Devmaya -->
     <div class="card devmaya-tight" style="width: 1296px; height: 347px;">
-        <img src="/assets/images/devmaya-bg-new.png" alt="DEVMAYA Background" class="card-bg" />
+        <picture class="card-bg">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/devmaya-banner2.png" />
+            <img src="/assets/images/devmaya-bg-new.png" alt="DEVMAYA Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
         
-        <img src="/assets/images/devmaya-title-official-trans.png" alt="DEVMAYA" class="devmaya-title-img" />
-        <img src="/assets/images/devmaya-punchline-official-trans.png" alt="The heart is the only bridge" class="devmaya-punchline-img" />
+        <!-- Desktop separate title & punchline -->
+        <img src="/assets/images/devmaya-title-official-trans.png" alt="DEVMAYA" class="devmaya-title-img desktop-only-img" />
+        <img src="/assets/images/devmaya-punchline-official-trans.png" alt="The heart is the only bridge" class="devmaya-punchline-img desktop-only-img" />
+
+        <!-- Mobile unified title + punchline asset matching user reference -->
+        <img src="/assets/images/mobile/Layer 3 copy.png" alt="DEVMAYA - The heart is the only bridge" class="devmaya-mobile-composite" />
         
         <div class="card-badges">
-            <img src="/assets/images/devmaya-status-dot.png" class="status-dot" alt="In Production" />
-            <img src="/assets/images/promise-feature-pill.png" class="pill-icon" alt="Feature" />
-            <img src="/assets/images/ai-icon-final copy 2.png" class="type-icon" alt="AI Native" />
-        </div>
+                <img src="/assets/images/devmaya-status-dot.png" class="status-dot desktop-badge" alt="In Production" />
+                <img src="/assets/images/promise-feature-pill.png" class="pill-icon desktop-badge" alt="Feature" />
+                <img src="/assets/images/ai-icon-final copy 2.png" class="type-icon desktop-badge" alt="AI Native" />
+                <img src="/assets/images/mobile/in production_icon copy.png" class="mobile-badge" alt="" />
+            </div>
     </div>
 
     <!-- Late -->
     <div class="card late-card" style="width: 1296px; height: 347px;">
-        <img src="/assets/images/late-banner-original.jpg" alt="LATE Background" class="card-bg" />
+        <picture class="card-bg">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/der-banner copy.png" />
+            <img src="/assets/images/late-banner-original.jpg" alt="LATE Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
         
-        <img src="/assets/images/late-logo-composited.png" alt="LATE" class="late-composite-img" />
+        <img src="/assets/images/late-logo-composited.png" alt="LATE" class="late-composite-img desktop-only-img" />
+        <img src="/assets/images/mobile/late-logo-One father. Two lifetimes. Thirty-five years too late. copy1 copy.png" alt="LATE - One father. Two lifetimes. Thirty-five years too late." class="late-mobile-composite" />
         
         <div class="card-badges">
-            <img src="/assets/images/devmaya-status-dot.png" class="status-dot" alt="In Development" />
-            <img src="/assets/images/promise-feature-pill.png" class="pill-icon" alt="Feature" />
-            <img src="/assets/images/live-action-icon copy 3.png" class="type-icon" alt="Live Action" />
-        </div>
+                <img src="/assets/images/devmaya-status-dot.png" class="status-dot desktop-badge" alt="In Development" />
+                <img src="/assets/images/promise-feature-pill.png" class="pill-icon desktop-badge" alt="Feature" />
+                <img src="/assets/images/live-action-icon copy 3.png" class="type-icon desktop-badge" alt="Live Action" />
+                <img src="/assets/images/mobile/in production_icon copy 2.png" class="mobile-badge" alt="" />
+            </div>
     </div>
 
     <!-- Shorts Row -->
@@ -57,9 +71,10 @@
             <img src="/assets/images/pencil-banner-new.png" alt="BELOW" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
         </picture>
             <div class="card-badges">
-                <img src="/assets/images/pencil-green-dot.png" class="status-dot" alt="In Production" />
-                <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
-                <img src="/assets/images/animation-icon_small copy 2.png" class="type-icon" alt="Animation" />
+                <img src="/assets/images/pencil-green-dot.png" class="status-dot desktop-badge" alt="In Production" />
+                <img src="/assets/images/short-icon1.png" class="pill-icon desktop-badge" alt="Short" />
+                <img src="/assets/images/animation-icon_small copy 2.png" class="type-icon desktop-badge" alt="Animation" />
+                <img src="/assets/images/mobile/pencil-status-iconin production_icon copy 7.png" class="mobile-badge" alt="" />
             </div>
         </div>
         <div class="card nanku-card" style="width: 419px; height: 348px;">
@@ -68,9 +83,10 @@
             <img src="/assets/images/nanku-banner.png" alt="NANKU" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
         </picture>
             <div class="card-badges">
-                <img src="/assets/images/in pre-production_icon copy 5.png" class="status-dot" alt="In Pre-production" />
-                <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
-                <img src="/assets/images/live-action-icon copy 3.png" class="type-icon" alt="Live Action" />
+                <img src="/assets/images/in pre-production_icon copy 5.png" class="status-dot desktop-badge" alt="In Pre-production" />
+                <img src="/assets/images/short-icon1.png" class="pill-icon desktop-badge" alt="Short" />
+                <img src="/assets/images/live-action-icon copy 3.png" class="type-icon desktop-badge" alt="Live Action" />
+                <img src="/assets/images/mobile/nanku-status-icon-in pre-production_icon copy 7.png" class="mobile-badge" alt="" />
             </div>
         </div>
         <div class="card blank-page-card" style="width: 419px; height: 348px;">
@@ -79,9 +95,10 @@
             <img src="/assets/images/the-blank-page-banner.png" alt="THE BLANK PAGE" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
         </picture>
             <div class="card-badges">
-                <img src="/assets/images/pencil-green-dot.png" class="status-dot" alt="In Production" />
-                <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
-                <img src="/assets/images/ai-icon-final copy 2.png" class="type-icon" alt="AI Native" />
+                <img src="/assets/images/pencil-green-dot.png" class="status-dot desktop-badge" alt="In Production" />
+                <img src="/assets/images/short-icon1.png" class="pill-icon desktop-badge" alt="Short" />
+                <img src="/assets/images/ai-icon-final copy 2.png" class="type-icon desktop-badge" alt="AI Native" />
+                <img src="/assets/images/mobile/blank-page-status-icon copy.png" class="mobile-badge" alt="" />
             </div>
         </div>
     </div>
@@ -90,11 +107,13 @@
     <div class="labs-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
         <div class="fluid-col" style="display: flex; flex-direction: column; width: 413px; justify-content: space-between;">
             <div class="card fs-pro-card" style="width: 413px; height: 167px;">
-                <picture class="card-bg ">
-            <source media="(max-width: 768px)" srcset="/assets/images/mobile/filmslate-labs-2-base copy.png" />
-            <img src="/assets/images/labs-2-base copy.png" alt="FilmSlate Pro Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
-        </picture>
-                <div class="fpro-container">
+                <picture class="card-bg">
+                    <source media="(max-width: 768px)" srcset="/assets/images/mobile/filmslate-labs-2-base copy.png" />
+                    <img src="/assets/images/labs-2-base copy.png" alt="FilmSlate Pro Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+                </picture>
+                
+                <!-- Desktop assembled F/PRO -->
+                <div class="fpro-container desktop-only-img">
                     <img src="/assets/images/fpro-app-icon.png" class="fpro-icon" alt="F/PRO" />
                     <img src="/assets/images/fpro-slanted-bar.png" class="fpro-divider" alt="/" />
                     <div class="fpro-text">
@@ -102,6 +121,9 @@
                         <span class="fpro-reimagined">Reimagined.</span>
                     </div>
                 </div>
+
+                <!-- Mobile unified F/PRO composite -->
+                <img src="/assets/images/mobile/filmslate-pro-logo-app-icon copy.png" alt="F/PRO The slate. Reimagined." class="fpro-mobile-composite" />
             </div>
             <div class="card abso-card" style="width: 413px; height: 167px;">
                 <picture class="card-bg ">
@@ -116,7 +138,10 @@
             <img src="/assets/images/collab_banner.png" alt="co/lab Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
         </picture>
             <div class="collab-content">
-                <img src="/assets/images/collab-logo.png" alt="co/lab." class="collab-logo" />
+                <picture>
+                    <source media="(max-width: 768px)" srcset="/assets/images/mobile/collab_logo copy.png" />
+                    <img src="/assets/images/collab-logo.png" alt="co/lab." class="collab-logo" />
+                </picture>
                 <span class="collab-subtitle">a lab for <strong><em>new forms</em></strong></span>
             </div>
         </div>
@@ -129,9 +154,12 @@
             <img src="/assets/images/arttvers3-banner.png" alt="Vision Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
         </picture>
         <div class="eye-content">
-            <img src="/assets/images/eye-logo.png" alt="Vision Logo" class="eye-logo" />
+            <picture>
+                <source media="(max-width: 768px)" srcset="/assets/images/mobile/ARTTVERS3-LOGO.png" />
+                <img src="/assets/images/eye-logo.png" alt="Vision Logo" class="eye-logo" />
+            </picture>
             <div class="eye-title">See beyond the frame <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2197;</span></div>
-            <div class="eye-subtitle">AInative / Hybrid</div>
+            <div class="eye-subtitle">AI-Native / Hybrid</div>
         </div>
     </div>
 </section>
@@ -194,6 +222,7 @@
         pointer-events: none;
     }
 
+    .devmaya-mobile-composite, .late-mobile-composite, .fpro-mobile-composite { display: none; }
     .devmaya-punchline-img {
         position: absolute;
         top: 48%; 
@@ -240,6 +269,7 @@
         height: 20px; 
         width: auto;
         display: block;
+        border-radius: 50px; /* Fix white artifacts in corners of provided pngs */
     }
 
     .type-icon {
@@ -347,16 +377,99 @@
     }
 
     @media (max-width: 768px) {
-        .promise-card { aspect-ratio: 1024 / 1536 !important; }
+        
+        .promise-card { 
+            aspect-ratio: 9 / 16 !important; 
+            width: 100vw !important;
+            max-width: 100vw !important;
+            margin-left: -24px !important; /* Counteract desktop-master padding */
+            margin-right: -24px !important;
+            border-radius: 28px !important; overflow: hidden !important;
+        }
         .devmaya-tight { aspect-ratio: 1172 / 665 !important; }
-        .late-card { aspect-ratio: 1296 / 347 !important; }
+        .desktop-only-img { display: none !important; }
+        .devmaya-mobile-composite {
+            display: block !important;
+            position: absolute;
+            top: 72% !important;
+            left: 65% !important;
+            transform: translate(-50%, -50%);
+            width: 50% !important;
+            max-width: 200px;
+            height: auto;
+            z-index: 5;
+            pointer-events: none;
+            opacity: 0.95;
+        }
+        .late-card { aspect-ratio: 1172 / 671 !important; }
+        .late-mobile-composite {
+            display: block !important;
+            position: absolute;
+            top: 70% !important;
+            left: 45% !important;
+            transform: translate(-50%, -50%);
+            width: 70% !important;
+            max-width: 250px;
+            height: auto;
+            z-index: 5;
+            pointer-events: none;
+            opacity: 0.95;
+        }
         .below-card { aspect-ratio: 419 / 348 !important; }
         .nanku-card { aspect-ratio: 419 / 348 !important; }
         .blank-page-card { aspect-ratio: 419 / 348 !important; }
         .fs-pro-card { aspect-ratio: 413 / 167 !important; }
+        .fpro-mobile-composite {
+            display: block !important;
+            position: absolute;
+            top: 50% !important;
+            left: 50% !important;
+            transform: translate(-50%, -50%);
+            width: 82% !important;
+            max-width: 280px;
+            height: auto;
+            z-index: 5;
+            pointer-events: none;
+        }
         .abso-card { aspect-ratio: 413 / 167 !important; }
         .collab-card { aspect-ratio: 858 / 347 !important; }
+        .collab-content {
+            top: 11% !important;
+            left: 7.5% !important;
+            transform: none !important;
+        }
+        .collab-logo {
+            width: 72px !important;
+            height: auto !important;
+            margin-bottom: 4px !important;
+        }
+        .collab-subtitle {
+            font-size: 8.5px !important;
+            letter-spacing: 0.1px;
+            color: #333333 !important;
+        }
         .artt-card { aspect-ratio: 1296 / 347 !important; }
+        .eye-content {
+            top: 48% !important;
+            left: 7.5% !important;
+            transform: translateY(-50%) !important;
+        }
+        .eye-logo {
+            width: 52px !important;
+            height: auto !important;
+            margin-bottom: 6px !important;
+        }
+        .eye-title {
+            font-size: 11px !important;
+            line-height: 1.2 !important;
+            margin-bottom: 3px !important;
+            letter-spacing: 0.2px !important;
+        }
+        .eye-subtitle {
+            font-size: 8.5px !important;
+            letter-spacing: 0.2px !important;
+            color: #999999 !important;
+        }
 
         /* The Collab/Abso wrapper is a flex column but wait, there is a row inside it. */
         .ecosystem-row {
@@ -396,6 +509,47 @@
             }
         }
         /* old fluid-row */
+        
+        .mobile-badge { display: none; }
+        @media (max-width: 768px) {
+            .desktop-badge { display: none !important; }
+            .mobile-badge { 
+                display: block !important; 
+                width: auto; 
+            }
+            
+            /* Specific scaling for the unified badges to look optically correct */
+            .promise-card .mobile-badge, .devmaya-tight .mobile-badge, .late-card .mobile-badge {
+                height: 14px !important;
+            }
+
+            .promise-title-img {
+                height: 13px !important; /* Make banner much smaller on mobile */
+            }
+
+            .below-card .mobile-badge, .nanku-card .mobile-badge {
+                height: 25px !important;
+            }
+            .blank-page-card .mobile-badge {
+                height: 28px !important;
+            }
+            
+            /* Override positioning to fit these unified assets perfectly */
+            .card-badges {
+                bottom: 16px !important;
+                right: 16px !important;
+                transform: scale(1) !important;
+            }
+            .below-card .card-badges, .nanku-card .card-badges {
+                bottom: 10px !important;
+                right: 10px !important;
+            }
+            .blank-page-card .card-badges {
+                bottom: 14px !important;
+                right: 14px !important;
+            }
+        }
+
         .old-fluid-row {
             flex-direction: column !important;
             width: 100% !important;

@@ -26,11 +26,51 @@
                 </div>
                 <div class="address">
                     #408 Cloud 9 Towers Sector 1<br>
-                    Vaishali Ghaziabad 201010 Uttar Pradesh
+                    Vaishali Ghaziabad 201010
                 </div>
             </div>
 
-            <div class="footer-links-grid">
+            
+            <div class="mobile-footer-links">
+                <div class="mobile-link-col left-col">
+                    <h4>About</h4>
+                    <a href="#">The Integrative</a>
+                    <a href="#">Manifesto</a>
+                    <a href="#">Disciplines</a>
+                    <a href="#">Contact</a>
+                    
+                    <h4 style="margin-top: 24px;">Shop <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2197;</span></h4>
+                    <a href="#">Film Objects</a>
+                    <a href="#">Artworks</a>
+                    <a href="#">Books/Comics</a>
+                    <a href="#">Music</a>
+                    <a href="#">ORIGINALS</a>
+
+                    <h4 style="margin-top: 24px;">Notebook</h4>
+                    <a href="#">KAVVV <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2301;</span></a>
+                    <a href="#">Editorial</a>
+                    <a href="#">kavvv/UNCUT <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2197;</span></a>
+                </div>
+                <div class="mobile-link-col right-col">
+                    <h4>Films</h4>
+                    <a href="#">Promise</a>
+                    <a href="#">DevMaya</a>
+                    <a href="#">Late (Der)</a>
+                    <a href="#">Pencil</a>
+                    <a href="#">The Blank Page</a>
+                    <a href="#">Nanku</a>
+
+                    <h4 style="margin-top: 24px;">Labs</h4>
+                    <a href="#" style="font-weight: 700;">abso. <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2197;</span></a>
+                    <a href="#">filmslatePro</a>
+                    <a href="#">MB:CoW</a>
+                    <a href="#">AuteurONE</a>
+                    <a href="#">LATE250D</a>
+                    <a href="#">Typefaces</a>
+                </div>
+            </div>
+
+            <div class="footer-links-grid desktop-footer-links">
                 <div class="link-column">
                     <h4>About</h4>
                     <a href="#">The Integrative</a>
@@ -79,14 +119,15 @@
                     <a href="https://absoluteartt.com/privacy" target="_blank">Privacy Policy</a>
                     <a href="https://absoluteartt.com/terms" target="_blank">Terms</a>
                     <a href="https://absoluteartt.com/faqs" target="_blank">FAQs</a>
-                    <a href="https://absoluteartt.com/brand-kit" target="_blank" style="text-decoration: underline;">Brand-kit</a>
+                    <a href="https://absoluteartt.com/brand-kit" target="_blank" style="text-decoration: underline; white-space: nowrap;">Brand-kit</a>
+                    <span class="permanent-ver-stamp">website ver - v0.2.1</span>
                 </div>
             </div>
             <div class="footer-credits" style="text-align: center; color: #b3b3b3; font-size: 12px; letter-spacing: 0.02em;">
                 <a href="https://kavvv.absoluteartt.com" target="_blank" style="color: inherit; text-decoration: none;">Handcrafted by ABSOLUTEARTT<span style="font-size: 0.6em; vertical-align: top;">&reg;</span> / KAVVV <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2301;</span></a>
             </div>
             <div class="copyright-lang" style="text-align: right;">
-                <span>&copy; 2027 ABSOLUTEARTT<span style="font-size: 0.6em; vertical-align: top;">&reg;</span> | All rights reserved.</span>
+                <span>&copy; 2027 ABSOLUTEARTT&reg; &bull; All rights reserved.</span>
             </div>
         </div>
     </div>
@@ -145,15 +186,15 @@
     }
 
     .footer-links-grid {
-        display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        gap: 60px;
+        display: grid !important;
+        grid-template-columns: repeat(5, 1fr) !important;
+        gap: 60px !important;
     }
 
     .link-column {
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
     }
 
     .link-column h4 {
@@ -161,14 +202,14 @@
         font-family: 'Lato', sans-serif;
         font-weight: 700;
         font-size: 14px;
-        color: #e6e6e6; /* Brightened for readability */
+        color: #a4a3a3; /* Subagent request */
     }
 
     .link-column a {
         font-family: 'Lato', sans-serif;
         font-weight: 400;
         font-size: 13px;
-        color: #888888; /* Darkened to offset regular weight */
+        color: #616161; /* Subagent request */
         text-decoration: none;
         transition: color 0.3s;
     }
@@ -186,21 +227,31 @@
         font-family: 'Lato', sans-serif;
         font-weight: 400;
         font-size: 12px;
-        color: #777777; /* Darkened to offset regular weight */
+        color: #3d3d3d; /* Subagent request */
     }
 
-    .footer-bottom-left { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .footer-bottom-left { flex: 1.2; display: flex; flex-direction: column; gap: 8px; }
     .footer-credits { flex: 1; text-align: center; }
     .copyright-lang { flex: 1; display: flex; justify-content: flex-end; align-items: flex-end; }
     .legal-links {
         display: flex;
-        gap: 20px;
+        align-items: center;
+        gap: 16px;
+        white-space: nowrap;
     }
 
+    .permanent-ver-stamp {
+        font-family: monospace;
+        font-size: 11px;
+        color: #555555;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+    }
     .legal-links a {
-        color: #777777; /* Darkened to offset regular weight */
+        color: #5c5c5c; /* Subagent request */
         text-decoration: none;
         transition: color 0.3s;
+        white-space: nowrap;
     }
     
     .legal-links a:hover {
@@ -211,8 +262,6 @@
         height: 12px;
         width: auto;
     }
-
-    
 
     .language {
         display: flex;
@@ -225,38 +274,105 @@
         height: 12px;
         width: auto;
     }
+
+    /* Desktop and Mobile footer links visibility */
+    .mobile-footer-links {
+        display: none;
+    }
+
     @media (max-width: 768px) {
         .footer-content {
-            flex-direction: column !important;
-            gap: 40px !important;
+            padding: 40px 20px 0 20px;
+        }
+        .footer-top {
+            flex-direction: column;
             align-items: center;
             text-align: center;
+            margin-bottom: 40px;
+            gap: 40px;
         }
-        .footer-left {
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
             align-items: center;
-            text-align: center;
+            width: 100%;
         }
-        .footer-right {
+
+        .desktop-footer-links {
+            display: none !important;
+        }
+        .mobile-footer-links {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            width: 100%;
+            padding: 0 32px;
+            box-sizing: border-box;
+            margin-bottom: 24px;
+        }
+        /* Exact center divider line */
+        .mobile-footer-links::after {
+            content: "";
+            position: absolute;
+            top: 6px;
+            bottom: 6px;
+            left: 50%;
+            width: 1px;
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateX(-50%);
+            pointer-events: none;
+        }
+        .mobile-link-col {
+            display: flex !important;
             flex-direction: column !important;
-            gap: 40px !important;
-            align-items: center;
+            gap: 12px !important;
         }
-        .link-column {
-            align-items: center;
+        .left-col {
+            align-items: flex-end;
+            text-align: right;
+            padding-right: 16px;
         }
+        .right-col {
+            align-items: flex-start;
+            text-align: left;
+            padding-left: 16px;
+        }
+        .mobile-link-col h4 {
+            margin: 0 0 4px 0;
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 13px; /* Slightly smaller for mobile optical balance */
+            color: #a4a3a3;
+        }
+        .mobile-link-col a {
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+            font-size: 12px; /* Slightly smaller for mobile */
+            color: #616161;
+            text-decoration: none;
+        }
+
         .footer-bottom {
-            flex-direction: column !important;
-            gap: 20px !important;
-            padding: 20px !important;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+            padding: 20px 0;
+            border-top: 1px solid #1a1a1a;
+        }
+        .footer-bottom-left, .footer-credits, .copyright-lang {
+            align-items: center;
+            justify-content: center;
+            width: 100%;
         }
         .legal-links {
-            flex-wrap: wrap;
             justify-content: center;
-        }
-        .site-footer {
-            padding: 40px 20px 20px 20px;
+            flex-wrap: wrap;
+            white-space: normal;
         }
     }
 </style>
+
 
 

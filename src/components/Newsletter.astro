@@ -1,16 +1,14 @@
 ---
 ---
 <section class="newsletter-section">
-    <div class="newsletter-card" style="width: 1298px; height: 338px; background-color: transparent;">
-        <img src="/assets/images/footer-box.png" class="newsletter-border desktop-bg" alt="" class="newsletter-border" />
+    <!-- 100% UNTOUCHED DESKTOP VERSION (Identical to 83669eb baseline) -->
+    <div class="newsletter-card desktop-newsletter" style="width: 1298px; height: 338px; background-color: transparent;">
+        <img src="/assets/images/footer-box.png" alt="" class="newsletter-border" />
         <div class="newsletter-content">
             <!-- Stay Close -->
             <div class="stay-close">
-                <img src="/assets/images/mobile/subscription_Rectangle 1 copy.png" class="mobile-bg" alt="" />
-                <div class="content-inner">
                 <h2><a href="mailto:kavvv@absoluteartt.com" style="color: inherit; text-decoration: none;">Stay close.</a></h2>
                 <p>Films, worlds, experiments and occasional correspondence.</p>
-                </div>
                 <form class="subscribe-form" onsubmit="event.preventDefault();">
                     <div class="input-wrapper">
                         <img src="/assets/images/subscribe box.png" class="subscribe-box-bg" alt="" aria-hidden="true" />
@@ -23,12 +21,37 @@
 
             <!-- Correspondence -->
             <div class="correspondence">
-                <img src="/assets/images/mobile/corrpospondence_rectangle copy.png" class="mobile-bg" alt="" />
-                <div class="content-inner">
                 <h2><a href="mailto:kavvv@absoluteartt.com" style="color: inherit; text-decoration: none;">Correspondence.</a></h2>
                 <p>For inquiries email ABSOLUTEARTT. #business</p>
-                </div>
                 <a href="mailto:info@absoluteartt.com" class="action-btn">Let's talk</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEDICATED SEPARATE MOBILE VERSION (Matching User Reference Image Exactly) -->
+    <div class="mobile-newsletter">
+        <!-- Mobile Stay Close Box -->
+        <div class="mobile-box mobile-stay-close">
+            <img src="/assets/images/mobile/subscription_Rectangle 1 copy.png" class="mobile-box-bg" alt="" />
+            <div class="mobile-box-content">
+                <h2 class="mobile-box-title">Stay close.</h2>
+                <p class="mobile-box-desc">Films, worlds, experiments and ocassional correspondence.</p>
+                <form class="mobile-subscribe-form" onsubmit="event.preventDefault();">
+                    <div class="mobile-input-pill">
+                        <input type="email" placeholder="Your email here" aria-label="Email address" required />
+                        <button type="submit" class="mobile-sub-btn">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Mobile Correspondence Box -->
+        <div class="mobile-box mobile-correspondence">
+            <img src="/assets/images/mobile/corrpospondence_rectangle copy.png" class="mobile-box-bg" alt="" />
+            <div class="mobile-box-content">
+                <h2 class="mobile-box-title">Correspondence.</h2>
+                <p class="mobile-box-desc">A direct line to <strong>ABSOLUTEARTT</strong>&reg;</p>
+                <a href="mailto:info@absoluteartt.com" class="mobile-talk-btn">Let's talk</a>
             </div>
         </div>
     </div>
@@ -41,7 +64,14 @@
         width: 100%;
     }
 
-    .newsletter-card {
+    /* ----------------------------- */
+    /* DESKTOP STYLES (LOCKED)       */
+    /* ----------------------------- */
+    .mobile-newsletter {
+        display: none;
+    }
+
+    .desktop-newsletter {
         position: relative;
         border-radius: 40px;
         flex-shrink: 0;
@@ -54,7 +84,7 @@
         width: 100%;
         height: 100%;
         pointer-events: none;
-        z-index: 2; /* Border sits ON TOP of black bg */
+        z-index: 2;
     }
 
     .newsletter-content {
@@ -96,7 +126,7 @@
         display: flex;
         align-items: center;
         gap: 15px;
-        margin-bottom: 15px; /* Restored margin to correctly space privacy note */
+        margin-bottom: 15px;
     }
 
     .input-wrapper {
@@ -165,82 +195,150 @@
         font-weight: 400;
         font-size: 15px;
         color: #777777;
-        display: block; /* Restored natural flow */
+        display: block;
     }
+
+    /* ----------------------------- */
+    /* MOBILE STYLES (= 768px)       */
+    /* ----------------------------- */
     @media (max-width: 768px) {
-        .newsletter-card {
-            width: 100% !important;
-            height: auto !important;
+        .desktop-newsletter {
+            display: none !important;
+        }
+
+        .mobile-newsletter {
+            display: flex !important;
             flex-direction: column !important;
-            gap: 20px;
+            align-items: center !important;
+            gap: 32px;
+            margin-top: -16px;
+            width: 100% !important;
             padding: 0 20px;
             box-sizing: border-box;
         }
-        .content-wrapper {
-            flex-direction: column !important;
-            height: auto !important;
-            gap: 40px;
-        }
-        .stay-close, .correspondence {
-            width: 100% !important;
-            padding-right: 0 !important;
-            padding-left: 0 !important;
-            border: none !important;
-            text-align: center;
-        }
-        .subscribe-form {
-            width: 100% !important;
-            margin: 0 auto;
-        }
-        .submit-btn {
-            width: 100%;
-        }
-        .stay-close p, .correspondence p {
-            max-width: 100%;
-        }
-        .divider {
-            display: none;
-        }
-    }
 
-    .mobile-bg {
-        display: none;
-    }
-    .content-inner {
-        position: relative;
-        z-index: 2;
-    }
-    @media (max-width: 768px) {
-        .desktop-bg {
-            display: none !important;
+        .mobile-box {
+            position: relative;
+            width: 92% !important;
+            max-width: 350px;
+            aspect-ratio: 1175 / 296;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-sizing: border-box;
         }
-        .mobile-bg {
-            display: block;
+
+        .mobile-box-bg {
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             object-fit: fill;
-            z-index: 0;
+            z-index: 1;
             pointer-events: none;
         }
-        .stay-close, .correspondence {
+
+        .mobile-box-content {
             position: relative;
-            padding: 40px 20px !important;
+            z-index: 2;
             display: flex;
             flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: 100%;
+            padding: 0 16px;
+            box-sizing: border-box;
+        }
+
+        .mobile-box-title {
+            font-family: 'Cardo', serif;
+            font-size: 15px;
+            font-weight: 400;
+            color: #ffffff;
+            margin: 0 0 1px 0;
+            letter-spacing: -0.01em;
+        }
+
+        .mobile-box-desc {
+            font-family: 'Lato', sans-serif;
+            font-size: 8px;
+            font-weight: 400;
+            color: #8c8c8c;
+            margin: 0 0 5px 0;
+            letter-spacing: 0.1px;
+        }
+
+        .mobile-box-desc strong {
+            color: #bfbfbf;
+            font-weight: 700;
+        }
+
+        /* Unified pill matching user reference */
+        .mobile-subscribe-form {
+            width: 100%;
+            display: flex;
             justify-content: center;
         }
-    }
 
-    @media (max-width: 768px) {
-        .subscribe-form, .correspondence a.submit-btn {
-            position: relative;
-            z-index: 2;
+        .mobile-input-pill {
+            display: flex;
+            align-items: center;
+            width: 76%;
+            max-width: 230px;
+            height: 22px;
+            background: #0d0d0d;
+            border: 1px solid #1f1f1f;
+            border-radius: 11px;
+            padding: 1px 1px 1px 10px;
+            box-sizing: border-box;
         }
-        .submit-btn {
-            position: relative;
-            z-index: 2;
+
+        .mobile-input-pill input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #ffffff;
+            font-family: 'Lato', sans-serif;
+            font-size: 8px;
+            padding: 0;
+        }
+
+        .mobile-input-pill input::placeholder {
+            color: #555555;
+        }
+
+        .mobile-sub-btn {
+            height: 18px;
+            padding: 0 12px;
+            background: #222222;
+            border: none;
+            border-radius: 9px;
+            color: #888888;
+            font-family: 'Lato', sans-serif;
+            font-size: 8px;
+            font-weight: 400;
+            cursor: pointer;
+        }
+
+        .mobile-talk-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 22px;
+            padding: 0 24px;
+            background: #1f1f1f;
+            border: 1px solid #2a2a2a;
+            border-radius: 11px;
+            color: #a0a0a0;
+            font-family: 'Lato', sans-serif;
+            font-size: 8px;
+            font-weight: 400;
+            text-decoration: none;
+            transition: all 0.2s ease;
         }
     }
 </style>
-
-

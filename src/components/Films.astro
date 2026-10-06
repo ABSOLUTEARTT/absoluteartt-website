@@ -50,7 +50,7 @@
     </div>
 
     <!-- Shorts Row -->
-    <div style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
+    <div class="fluid-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
         <div class="card below-card" style="width: 419px; height: 348px;">
             <picture class="card-bg ">
             <source media="(max-width: 768px)" srcset="/assets/images/mobile/pencil-banner-new copy.png" />
@@ -87,8 +87,8 @@
     </div>
 
     <!-- Labs Row -->
-    <div style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
-        <div style="display: flex; flex-direction: column; width: 413px; justify-content: space-between;">
+    <div class="fluid-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
+        <div class="fluid-col" style="display: flex; flex-direction: column; width: 413px; justify-content: space-between;">
             <div class="card fs-pro-card" style="width: 413px; height: 167px;">
                 <picture class="card-bg ">
             <source media="(max-width: 768px)" srcset="/assets/images/mobile/filmslate-labs-2-base copy.png" />
@@ -363,6 +363,17 @@
             flex-direction: column !important;
             height: auto !important;
         }
+        
+        .fluid-row {
+            flex-direction: column !important;
+            width: 100% !important;
+            gap: 16px !important;
+        }
+        .fluid-col {
+            width: 100% !important;
+            gap: 16px !important;
+        }
+
         .ecosystem-col {
             flex-direction: column !important;
             width: 100% !important;

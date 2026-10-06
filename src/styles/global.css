@@ -237,7 +237,8 @@ a {
         --gap-tight: 8px;
     }
 
-    body {
+    html, body {
+        min-width: 0 !important;
         overflow-x: hidden;
     }
 
@@ -267,6 +268,9 @@ a {
         gap: var(--gap-standard) !important;
     }
 }
+
+
+
 
 
 

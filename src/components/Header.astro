@@ -133,13 +133,12 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        transition: color 0.3s ease, transform 0.3s ease;
+        transition: color 0.3s ease;
     }
     
     .tool-btn:hover {
         color: var(--text-color);
-        transform: scale(1.05);
-    }
+        }
 
 
     /* Dynamic Area (Grid stacking for smooth fades) */
@@ -156,7 +155,7 @@
         display: flex;
         align-items: center;
         gap: 8px;
-        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         opacity: 1;
         pointer-events: auto;
         transform: translateY(0);
@@ -183,7 +182,7 @@
         grid-area: stack;
         display: flex;
         gap: 40px; /* Space between links */
-        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         opacity: 0;
         pointer-events: none;
         transform: translateY(-4px); /* Slight slide down effect */
@@ -251,7 +250,7 @@
 
     .editorial-burger, .editorial-cross {
         grid-area: icon-stack;
-        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     /* Burger Lines */
@@ -260,8 +259,7 @@
         height: 10px;
         position: relative;
         opacity: 1;
-        transform: rotate(0deg);
-    }
+        }
     
     .burger-line {
         position: absolute;
@@ -282,7 +280,7 @@
         height: 16px;
         position: relative;
         opacity: 0;
-        transform: rotate(-90deg); /* Pre-rotated for graceful spin in */
+        /* Pre-rotated for graceful spin in */
     }
 
     .cross-line {
@@ -300,13 +298,11 @@
     /* Icon Open States */
     .main-header.menu-open .editorial-burger {
         opacity: 0;
-        transform: rotate(90deg);
-    }
+        }
 
     .main-header.menu-open .editorial-cross {
         opacity: 1;
-        transform: rotate(0deg);
-    }
+        }
 
     :global([data-theme="dark"]) .logo-img {
         filter: brightness(0) invert(1);
@@ -314,6 +310,18 @@
     :global([data-theme="dark"]) .status-dot-img,
     :global([data-theme="dark"]) .status-dot-img {
         filter: invert(1);
+    }
+    @media (max-width: 768px) {
+        .inline-nav {
+            gap: 16px;
+        }
+        .logo-img {
+            height: 12px;
+        }
+        .main-header {
+            padding-left: var(--header-padding-x);
+            padding-right: var(--header-padding-x);
+        }
     }
 </style>
 
@@ -391,4 +399,5 @@
     // Init theme icon state based on the global attribute set by Layout.astro
     updateThemeIcon();
 </script>
+
 

@@ -11,7 +11,7 @@ const { title } = Astro.props;
 	<head>
 		<meta charset="UTF-8" />
 		<!-- Fixed viewport width to force desktop layout on mobile devices -->
-		<meta name="viewport" content="width=1440" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>{title}</title>
         <meta name="description" content="ABSOLUTEARTTAr is an auteur-driven film studio creating original IP.">
 	
@@ -78,8 +78,10 @@ const { title } = Astro.props;
                         if (distance > 0) {
                             // Incoming
                             const easedDist = Math.pow(distance, 1.5);
-                            yOffset = easedDist * 24;
-                            scale = 1 - (easedDist * 0.012);
+                            const yMultiplier = window.innerWidth <= 768 ? 12 : 24;
+                            yOffset = easedDist * yMultiplier;
+                            const scaleMultiplier = window.innerWidth <= 768 ? 0.006 : 0.012;
+                            scale = 1 - (easedDist * scaleMultiplier);
                             
                             // Micro-detail: image shifts 2px during final 20%
                             if (distance < 0.2) {
@@ -122,3 +124,4 @@ const { title } = Astro.props;
         </script>
 	</body>
 </html>
+

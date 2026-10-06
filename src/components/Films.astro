@@ -4,7 +4,10 @@
     <!-- Hero / Promise -->
     <div class="card promise-card" style="width: 1440px; height: 741px;">
         <!-- New Background without badges/logos -->
-        <img src="/assets/images/PROMISE-BG-V3.jpg" alt="PROMISE Background" class="card-bg" />
+        <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/PROMISE-HEADER-LANDING.png" />
+            <img src="/assets/images/PROMISE-BG-V3.jpg" alt="PROMISE Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
         
         <!-- Center composite logo for Promise, shifted UP to sit above baked text -->
         <div class="promise-center-logo">
@@ -34,7 +37,7 @@
     </div>
 
     <!-- Late -->
-    <div class="card" style="width: 1296px; height: 347px;">
+    <div class="card late-card" style="width: 1296px; height: 347px;">
         <img src="/assets/images/late-banner-original.jpg" alt="LATE Background" class="card-bg" />
         
         <img src="/assets/images/late-logo-composited.png" alt="LATE" class="late-composite-img" />
@@ -48,24 +51,33 @@
 
     <!-- Shorts Row -->
     <div style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
-        <div class="card" style="width: 419px; height: 348px;">
-            <img src="/assets/images/pencil-banner-new.png" alt="BELOW" class="card-bg" />
+        <div class="card below-card" style="width: 419px; height: 348px;">
+            <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/pencil-banner-new copy.png" />
+            <img src="/assets/images/pencil-banner-new.png" alt="BELOW" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
             <div class="card-badges">
                 <img src="/assets/images/pencil-green-dot.png" class="status-dot" alt="In Production" />
                 <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
                 <img src="/assets/images/animation-icon_small copy 2.png" class="type-icon" alt="Animation" />
             </div>
         </div>
-        <div class="card" style="width: 419px; height: 348px;">
-            <img src="/assets/images/nanku-banner.png" alt="NANKU" class="card-bg" />
+        <div class="card nanku-card" style="width: 419px; height: 348px;">
+            <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/nanku-banner.png" />
+            <img src="/assets/images/nanku-banner.png" alt="NANKU" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
             <div class="card-badges">
                 <img src="/assets/images/in pre-production_icon copy 5.png" class="status-dot" alt="In Pre-production" />
                 <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
                 <img src="/assets/images/live-action-icon copy 3.png" class="type-icon" alt="Live Action" />
             </div>
         </div>
-        <div class="card" style="width: 419px; height: 348px;">
-            <img src="/assets/images/the-blank-page-banner.png" alt="THE BLANK PAGE" class="card-bg" />
+        <div class="card blank-page-card" style="width: 419px; height: 348px;">
+            <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/the-blank-page-banner.png" />
+            <img src="/assets/images/the-blank-page-banner.png" alt="THE BLANK PAGE" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
             <div class="card-badges">
                 <img src="/assets/images/pencil-green-dot.png" class="status-dot" alt="In Production" />
                 <img src="/assets/images/short-icon1.png" class="pill-icon" alt="Short" />
@@ -77,8 +89,11 @@
     <!-- Labs Row -->
     <div style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
         <div style="display: flex; flex-direction: column; width: 413px; justify-content: space-between;">
-            <div class="card" style="width: 413px; height: 167px;">
-                <img src="/assets/images/labs-2-base copy.png" alt="FilmSlate Pro Background" class="card-bg" />
+            <div class="card fs-pro-card" style="width: 413px; height: 167px;">
+                <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/filmslate-labs-2-base copy.png" />
+            <img src="/assets/images/labs-2-base copy.png" alt="FilmSlate Pro Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
                 <div class="fpro-container">
                     <img src="/assets/images/fpro-app-icon.png" class="fpro-icon" alt="F/PRO" />
                     <img src="/assets/images/fpro-slanted-bar.png" class="fpro-divider" alt="/" />
@@ -88,12 +103,18 @@
                     </div>
                 </div>
             </div>
-            <div class="card" style="width: 413px; height: 167px;">
-                <img src="/assets/images/labs-3-abso-banner copy.png" alt="abso." class="card-bg" />
+            <div class="card abso-card" style="width: 413px; height: 167px;">
+                <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/labs-3-abso-banner copy.png" />
+            <img src="/assets/images/labs-3-abso-banner copy.png" alt="abso." class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
             </div>
         </div>
-        <div class="card" style="width: 858px; height: 347px;">
-            <img src="/assets/images/collab_banner.png" alt="co/lab Background" class="card-bg" />
+        <div class="card collab-card" style="width: 858px; height: 347px;">
+            <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/collab_banner copy.png" />
+            <img src="/assets/images/collab_banner.png" alt="co/lab Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
             <div class="collab-content">
                 <img src="/assets/images/collab-logo.png" alt="co/lab." class="collab-logo" />
                 <span class="collab-subtitle">a lab for <strong><em>new forms</em></strong></span>
@@ -102,8 +123,11 @@
     </div>
 
     <!-- Vision / Eye -->
-    <div class="card" style="width: 1296px; height: 347px;">
-        <img src="/assets/images/arttvers3-banner.png" alt="Vision Background" class="card-bg" />
+    <div class="card artt-card" style="width: 1296px; height: 347px;">
+        <picture class="card-bg ">
+            <source media="(max-width: 768px)" srcset="/assets/images/mobile/arttvers3-banner copy.png" />
+            <img src="/assets/images/arttvers3-banner.png" alt="Vision Background" class="card-bg" style="width:100%;height:100%;object-fit:cover;" />
+        </picture>
         <div class="eye-content">
             <img src="/assets/images/eye-logo.png" alt="Vision Logo" class="eye-logo" />
             <div class="eye-title">See beyond the frame <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2197;</span></div>
@@ -321,4 +345,28 @@
         line-height: 1.2;
         margin-top: 0;
     }
+
+    @media (max-width: 768px) {
+        .promise-card { aspect-ratio: 1322 / 2078 !important; }
+        .devmaya-tight { aspect-ratio: 1172 / 665 !important; }
+        .late-card { aspect-ratio: 1296 / 347 !important; }
+        .below-card { aspect-ratio: 419 / 348 !important; }
+        .nanku-card { aspect-ratio: 419 / 348 !important; }
+        .blank-page-card { aspect-ratio: 419 / 348 !important; }
+        .fs-pro-card { aspect-ratio: 413 / 167 !important; }
+        .abso-card { aspect-ratio: 413 / 167 !important; }
+        .collab-card { aspect-ratio: 858 / 347 !important; }
+        .artt-card { aspect-ratio: 1296 / 347 !important; }
+
+        /* The Collab/Abso wrapper is a flex column but wait, there is a row inside it. */
+        .ecosystem-row {
+            flex-direction: column !important;
+            height: auto !important;
+        }
+        .ecosystem-col {
+            flex-direction: column !important;
+            width: 100% !important;
+        }
+    }
 </style>
+

@@ -225,3 +225,48 @@ a {
 [data-theme="dark"] .promise-card:hover::after {
     opacity: 0.03; /* Extremely minimal */
 }
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 768px) {
+    :root {
+        --header-padding-x: 20px;
+        --page-width: 100%;
+        --content-width: 100%;
+        --padding-standard: 20px;
+        --gap-standard: 16px;
+        --gap-tight: 8px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Force all hardcoded desktop cards and containers to flow vertically and fit screen */
+    .card,
+    div[style*="width: 1296px"],
+    div[style*="width: 1440px"],
+    div[style*="width: 858px"],
+    div[style*="width: 413px"],
+    div[style*="width: 419px"] {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+        .desktop-master {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        padding-left: var(--header-padding-x);
+        padding-right: var(--header-padding-x);
+        box-sizing: border-box;
+    }
+    /* Convert flex rows to columns */
+    div[style*="display: flex; flex-direction: row"] {
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: var(--gap-standard) !important;
+    }
+}
+
+
+

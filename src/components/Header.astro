@@ -322,8 +322,13 @@
             padding-left: var(--header-padding-x);
             padding-right: var(--header-padding-x);
         }
-    }
-</style>
+        .right-tools {
+            display: none !important;
+        }
+        .status-indicator {
+            display: none !important;
+        }
+    }</style>
 
 
 <script>
@@ -399,5 +404,6 @@
     // Init theme icon state based on the global attribute set by Layout.astro
     updateThemeIcon();
 </script>
+
 
 

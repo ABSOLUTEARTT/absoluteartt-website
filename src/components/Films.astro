@@ -50,7 +50,7 @@
     </div>
 
     <!-- Shorts Row -->
-    <div class="fluid-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
+    <div class="shorts-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
         <div class="card below-card" style="width: 419px; height: 348px;">
             <picture class="card-bg ">
             <source media="(max-width: 768px)" srcset="/assets/images/mobile/pencil-banner-new copy.png" />
@@ -87,7 +87,7 @@
     </div>
 
     <!-- Labs Row -->
-    <div class="fluid-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
+    <div class="labs-row" style="display: flex; flex-direction: row; width: 1296px; justify-content: space-between;">
         <div class="fluid-col" style="display: flex; flex-direction: column; width: 413px; justify-content: space-between;">
             <div class="card fs-pro-card" style="width: 413px; height: 167px;">
                 <picture class="card-bg ">
@@ -347,7 +347,7 @@
     }
 
     @media (max-width: 768px) {
-        .promise-card { aspect-ratio: 1322 / 2078 !important; }
+        .promise-card { aspect-ratio: 1024 / 1536 !important; }
         .devmaya-tight { aspect-ratio: 1172 / 665 !important; }
         .late-card { aspect-ratio: 1296 / 347 !important; }
         .below-card { aspect-ratio: 419 / 348 !important; }
@@ -364,7 +364,39 @@
             height: auto !important;
         }
         
-        .fluid-row {
+        
+        .shorts-row {
+            display: grid !important;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px !important;
+            width: 100% !important;
+        }
+        .blank-page-card {
+            grid-column: span 2;
+        }
+        .labs-row {
+            display: flex !important;
+            flex-direction: column !important;
+            width: 100% !important;
+            gap: 16px !important;
+        }
+
+                @media (max-width: 768px) {
+            .card-badges {
+                bottom: 12px;
+                right: 12px;
+                gap: 6px;
+                transform: scale(0.85);
+                transform-origin: bottom right;
+            }
+            .promise-card .card-badges, .devmaya-tight .card-badges, .late-card .card-badges, .artt-card .card-badges, .collab-card .card-badges, .blank-page-card .card-badges {
+                transform: scale(1);
+                bottom: 16px;
+                right: 16px;
+            }
+        }
+        /* old fluid-row */
+        .old-fluid-row {
             flex-direction: column !important;
             width: 100% !important;
             gap: 16px !important;
@@ -380,4 +412,5 @@
         }
     }
 </style>
+
 

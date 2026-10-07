@@ -101,8 +101,10 @@ html, body {
     font-family: 'Lato', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    min-width: 0; 
-    overflow-x: hidden; /* Hide horizontal scrollbar caused by 100vw footer */
+    min-width: 1440px;
+    overflow-x: hidden;
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
 }
 
 a {
@@ -283,65 +285,7 @@ a {
 }
 
 
-/* --- INTERMEDIATE VIEWPORT (769px - 1439px): TABLET & LAPTOP --- */
-/* Scales the locked desktop presentation proportionally to fit the viewport at 100% browser zoom */
-@media (min-width: 769px) and (max-width: 1439px) {
-    body {
-        overflow-x: hidden;
-    }
-    .desktop-master {
-        width: 100vw !important;
-        max-width: 100vw !important;
-        padding-left: clamp(24px, 4vw, 72px) !important;
-        padding-right: clamp(24px, 4vw, 72px) !important;
-        box-sizing: border-box;
-    }
-    .content-stack {
-        width: 100% !important;
-    }
-    /* Scale containers proportionally to available content width */
-    .card,
-    div[style*="width: 1296px"],
-    div[style*="width: 1440px"] {
-        width: 100% !important;
-        max-width: 1296px !important;
-        height: auto !important;
-    }
-    /* Maintain identical card aspect ratios on intermediate screens */
-    .promise-card { aspect-ratio: 1440 / 741 !important; }
-    .devmaya-tight { aspect-ratio: 1296 / 347 !important; }
-    .late-card { aspect-ratio: 1296 / 347 !important; }
-    .below-card { aspect-ratio: 419 / 348 !important; }
-    .nanku-card { aspect-ratio: 419 / 348 !important; }
-    .blank-page-card { aspect-ratio: 419 / 348 !important; }
-    .fs-pro-card { aspect-ratio: 413 / 167 !important; }
-    .abso-card { aspect-ratio: 413 / 167 !important; }
-    .collab-card { aspect-ratio: 858 / 347 !important; }
-    .artt-card { aspect-ratio: 1296 / 347 !important; }
 
-    /* Preserve desktop row layout on tablet */
-    div[style*="display: flex; flex-direction: row"] {
-        width: 100% !important;
-        gap: 16px !important;
-    }
-    .fluid-col {
-        width: 32% !important;
-    }
-    div[style*="width: 858px"] {
-        width: 66% !important;
-    }
-    div[style*="width: 419px"] {
-        width: 32% !important;
-    }
-    .legend-wrapper {
-        width: 100% !important;
-        height: auto !important;
-        aspect-ratio: 1296 / 200;
-    }
-    .newsletter-card {
-        width: 100% !important;
-        max-width: 1298px !important;
-        height: auto !important;
-        aspect-ratio: 1298 / 338;
-    }
-}
+
+
+

@@ -123,8 +123,9 @@
                     <span class="permanent-ver-stamp">website ver - v0.2.1</span>
                 </div>
             </div>
-            <div class="footer-credits" style="text-align: center; color: #b3b3b3; font-size: 12px; letter-spacing: 0.02em;">
-                <a href="https://kavvv.absoluteartt.com" target="_blank" style="color: inherit; text-decoration: none;">Handcrafted by ABSOLUTEARTT<span style="font-size: 0.6em; vertical-align: top;">&reg;</span> / KAVVV <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2301;</span></a>
+            <div class="footer-credits">
+                This website was made using <a href="https://astro.build/" target="_blank" rel="noopener noreferrer">Astro</a> and <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.<br />
+                Designed by <a href="https://absoluteartt.com/" target="_blank" rel="noopener noreferrer">ABSOLUTEARTT<span style="font-size: 0.6em; vertical-align: top;">&reg;</span></a> / <a href="https://kavvv.absoluteartt.com/" target="_blank" rel="noopener noreferrer">KAVVV <span style="font-family: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;">&#x2301;</span></a>.
             </div>
             <div class="copyright-lang" style="text-align: right;">
                 <span>&copy; 2027 ABSOLUTEARTT&reg; &bull; All rights reserved.</span>
@@ -231,7 +232,24 @@
     }
 
     .footer-bottom-left { flex: 1.2; display: flex; flex-direction: column; gap: 8px; }
-    .footer-credits { flex: 1; text-align: center; }
+    .footer-credits {
+        flex: 1.1;
+        text-align: center;
+        color: #b3b3b3;
+        font-size: 12px;
+        letter-spacing: 0.02em;
+        line-height: 1.55;
+    }
+    .footer-credits a {
+        color: #d0d0d0;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+        transition: color 0.3s, border-color 0.3s;
+    }
+    .footer-credits a:hover {
+        color: #ffffff;
+        border-bottom-color: #ffffff;
+    }
     .copyright-lang { flex: 1; display: flex; justify-content: flex-end; align-items: flex-end; }
     .legal-links {
         display: flex;

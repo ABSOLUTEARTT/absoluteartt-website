@@ -1,15 +1,16 @@
-# ABSOLUTEARTT® Website v0.2.4
+# ABSOLUTEARTT® Website v0.2.5
 
 This is the Astro-based implementation of the ABSOLUTEARTT® production website.
 
 ## Current Release
 
-**v0.2.4**
+**v0.2.5**
 
-Styled footer credits in uniform muted grey without link underlines, brightening to off-white on hover.
+Moved `website ver - v0.2.1` below footer credits and removed the floating bottom-center green-light badge.
 
 ## Version History
 
+- **v0.2.5** — Moved version stamp under footer credits and removed floating bottom-center badge
 - **v0.2.4** — Footer credits muted grey styling with off-white link hover
 - **v0.2.3** — Updated footer credits for Astro & GitHub Pages
 - **v0.2.2** — Migrated hosting & CI/CD deployment to GitHub Pages (`absoluteartt.com`)

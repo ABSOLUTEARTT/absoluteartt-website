@@ -122,53 +122,7 @@ const { title } = Astro.props;
                 updateStack();
             });
         </script>
-	
-    <!-- Floating Version Badge (Persistent Dev Tracker) -->
-    <div id="dynamic-dev-badge" class="floating-dev-badge">
-        <span class="badge-dot"></span>
-        <span class="badge-text">website ver - v0.2.1</span>
-    </div>
-
-    <style is:global>
-        .floating-dev-badge {
-            position: fixed;
-            bottom: 24px;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 99999;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 16px;
-            background: rgba(14, 14, 14, 0.82);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-radius: 20px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
-            pointer-events: none;
-            user-select: none;
-            transition: opacity 0.3s ease;
-        }
-        .floating-dev-badge .badge-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background-color: #00e676;
-            box-shadow: 0 0 8px rgba(0, 230, 118, 0.8);
-            display: inline-block;
-        }
-        .floating-dev-badge .badge-text {
-            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
-            font-size: 11px;
-            font-weight: 500;
-            color: #dcdcdc;
-            letter-spacing: 0.04em;
-            white-space: nowrap;
-        }
-    </style>
-
-</body>
+	</body>
 </html>
 
 

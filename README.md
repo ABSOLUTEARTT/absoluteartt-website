@@ -1,15 +1,16 @@
-# ABSOLUTEARTT® Website v0.2.6
+# ABSOLUTEARTT® Website v0.2.7
 
 This is the Astro-based implementation of the ABSOLUTEARTT® production website.
 
 ## Current Release
 
-**v0.2.6**
+**v0.2.7**
 
-Lowered the center footer credits & version stamp block (`24px`) for improved vertical balance.
+Updated footer version stamp label to `website v: 0.2.1`.
 
 ## Version History
 
+- **v0.2.7** — Minimal footer version stamp (`website v: 0.2.1`)
 - **v0.2.6** — Lowered center footer credits & version stamp vertically
 - **v0.2.5** — Moved version stamp under footer credits and removed floating bottom-center badge
 - **v0.2.4** — Footer credits muted grey styling with off-white link hover

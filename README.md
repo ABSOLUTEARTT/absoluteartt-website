@@ -6,11 +6,11 @@ This is the Astro-based implementation of the ABSOLUTEARTT® production website.
 
 **v0.2.2**
 
-Migrated production hosting and automated CI/CD deployment from AWS Lightsail to GitHub Pages (`www.absoluteartt.com`).
+Migrated production hosting and automated CI/CD deployment from AWS Lightsail to GitHub Pages (`absoluteartt.com`).
 
 ## Version History
 
-- **v0.2.2** — Migrated hosting & CI/CD deployment to GitHub Pages (`www.absoluteartt.com`)
+- **v0.2.2** — Migrated hosting & CI/CD deployment to GitHub Pages (`absoluteartt.com`)
 - **v0.2.1.2** — Mobile + Desktop Site footer refinement / final viewport work
 - **v0.2.1** — Mobile responsive layout implementation
 - **v0.1** — Desktop launch (Alpha)
